@@ -2,7 +2,7 @@
 
 **Founder @ [Qrunch](https://qrunch.app) · PhD Economist & ML Engineer · San Francisco**
 
-I build systems that learn what people actually want—and autonomous agent organizations that ship software at founder speed.
+I believe in the potency of **decentralized marketplaces and decentralized solutions**—building systems that learn what people want without trapping context in silos, and orchestrating **swarms of autonomous agents** to build and verify production software.
 
 [qrunch.app](https://qrunch.app) · [Research & CV](https://rustinpartow.github.io) · [rustin@qrunch.app](mailto:rustin@qrunch.app)
 
