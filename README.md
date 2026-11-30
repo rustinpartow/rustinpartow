@@ -36,7 +36,7 @@ I don't use AI as an autocomplete sidebar—I operate a **multi-model, multi-lan
 My throughline is **matching, market design, and structural ML under private information**:
 
 - **Founder, Qrunch** *(Current)* — Active preference elicitation, adaptive modeling, and autonomous agent stack.
-- **First Economist Hire, Mercor** *(~9 months)* — Founding economist on AI-driven talent matching and marketplace design.
+- **Machine Learning Engineer, Mercor** *(Jan–Oct 2026)* — Worked across AI-powered talent matching, marketplace economics, and product engineering; helped establish a marketplace-focused team spanning pricing, incentives, matching, experimentation, and measurement science.
 - **Staff Economist & ML Engineer, Instacart** *(2021–)* — Marketplace economics, paid marketing optimization, and adaptive experimentation systems.
 - **Data Scientist / Economist, Uber** *(2020 – 2021)* — Dynamic structural modeling for supply-lever allocation, retention signal extraction from noisy time-series data, and Rides/Eats shared supply optimization.
 - **Ph.D. Economics, UCLA** *(2020)* — Dissertation on *Matching, Reallocation, and Retention in Labor Markets* (advised by Maurizio Mazzocco & Moshe Buchinsky). Working papers: *The Inverted Job Ladder in Skilled Professions* and *Collusive Capacity in Dynamic Oligopoly*.
