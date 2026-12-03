@@ -1,16 +1,16 @@
 # Rustin Partow
 
-**Founder @ [Qrunch](https://qrunch.app) · PhD Economist & ML Engineer · San Francisco**
+**Researcher · Ph.D. Economist & ML Engineer · San Francisco**
 
-I believe in the potency of **decentralized marketplaces and decentralized solutions**—building systems that learn what people want without trapping context in silos, and orchestrating **swarms of autonomous agents** to build and verify production software.
+I believe in the potency of **decentralized marketplaces and decentralized solutions**—exploring systems that understand user preferences to augment decentralized agentic commerce without trapping context inside centralized silos.
 
 [qrunch.app](https://qrunch.app) · [Research & CV](https://rustinpartow.github.io) · [rustin@qrunch.app](mailto:rustin@qrunch.app)
 
 ---
 
-### What I'm Building: [Qrunch](https://qrunch.app)
+### Current Exploration: [Qrunch](https://qrunch.app)
 
-Every AI product cold-starts you from a blank text box or traps your taste inside an ad-driven feed. **Qrunch** is preference infrastructure: it learns a user's taste in seconds and serves that understanding to any application as a portable, user-revocable profile.
+Every AI product cold-starts you from a blank text box or traps your taste inside an ad-driven feed. **Qrunch** is an early exploration into preference infrastructure for decentralized agentic commerce: learning a user's taste quickly and serving that understanding to any agent or application as a portable, user-revocable profile.
 
 - **Dual-Approach Preference Engine**: Combines **True Thompson Sampling** over lazy-cached item embeddings (sampling directly from the multivariate Gaussian posterior, not adding heuristic noise) with **LLM-generated concrete scenarios** engineered for **<2-second** gut-reaction choices.
 - **Information Gain Optimization**: Selects the next question by maximizing expected entropy reduction (`IG = H(before) - E[H(after)]`) across a **6,176-dimensional Dirichlet posterior**.
@@ -35,7 +35,7 @@ I don't use AI as an autocomplete sidebar—I operate a **multi-model, multi-lan
 
 My throughline is **matching, market design, and structural ML under private information**:
 
-- **Founder, Qrunch** *(Current)* — Active preference elicitation, adaptive modeling, and autonomous agent stack.
+- **Independent Research & Exploration, Qrunch** *(Current)* — Active preference elicitation and adaptive modeling for decentralized agentic commerce.
 - **Machine Learning Engineer, Mercor** *(Jan–Oct 2026)* — Worked across AI-powered talent matching, marketplace economics, and product engineering; helped establish a marketplace-focused team spanning pricing, incentives, matching, experimentation, and measurement science.
 - **Staff Economist & ML Engineer, Instacart** *(2021–)* — Marketplace economics, paid marketing optimization, and adaptive experimentation systems.
 - **Data Scientist / Economist, Uber** *(2020 – 2021)* — Dynamic structural modeling for supply-lever allocation, retention signal extraction from noisy time-series data, and Rides/Eats shared supply optimization.
@@ -52,4 +52,4 @@ My throughline is **matching, market design, and structural ML under private inf
 
 ---
 
-*Building Qrunch in San Francisco · [rustin@qrunch.app](mailto:rustin@qrunch.app)*
+*Exploring preference infrastructure for decentralized agentic commerce in San Francisco · [rustin@qrunch.app](mailto:rustin@qrunch.app)*
