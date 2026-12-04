@@ -12,8 +12,6 @@ I believe in the potency of **decentralized marketplaces and decentralized solut
 
 Every AI product cold-starts you from a blank text box or traps your taste inside an ad-driven feed. **Qrunch** is an early exploration into preference infrastructure for decentralized agentic commerce: learning a user's taste quickly and serving that understanding to any agent or application as a portable, user-revocable profile.
 
-- **Dual-Approach Preference Engine**: Combines **True Thompson Sampling** over lazy-cached item embeddings (sampling directly from the multivariate Gaussian posterior, not adding heuristic noise) with **LLM-generated concrete scenarios** engineered for **<2-second** gut-reaction choices.
-- **Information Gain Optimization**: Selects the next question by maximizing expected entropy reduction (`IG = H(before) - E[H(after)]`) across a **6,176-dimensional Dirichlet posterior**.
 - **Portable Provider API**: Decouples preference learning from application logic via scoped, revocable versioned snapshots—powering **Kitchen** (pantry & meal planning) and **YES** (reciprocal matching & venues).
 
 ---
@@ -36,7 +34,7 @@ I don't use AI as an autocomplete sidebar—I operate a **multi-model, multi-lan
 My throughline is **matching, market design, and structural ML under private information**:
 
 - **Independent Research & Exploration, Qrunch** *(Current)* — Active preference elicitation and adaptive modeling for decentralized agentic commerce.
-- **Machine Learning Engineer, Mercor** *(Jan–Oct 2026)* — Worked across AI-powered talent matching, marketplace economics, and product engineering; helped establish a marketplace-focused team spanning pricing, incentives, matching, experimentation, and measurement science.
+- **Economist and Machine Learning Engineer, Mercor** *(Jan–Oct 2026)* — Worked across AI-powered talent matching, marketplace economics, and product engineering; helped establish a marketplace-focused team spanning pricing, incentives, matching, experimentation, and measurement science.
 - **Staff Economist & ML Engineer, Instacart** *(2021–)* — Marketplace economics, paid marketing optimization, and adaptive experimentation systems.
 - **Data Scientist / Economist, Uber** *(2020 – 2021)* — Dynamic structural modeling for supply-lever allocation, retention signal extraction from noisy time-series data, and Rides/Eats shared supply optimization.
 - **Ph.D. Economics, UCLA** *(2020)* — Dissertation on *Matching, Reallocation, and Retention in Labor Markets* (advised by Maurizio Mazzocco & Moshe Buchinsky). Working papers: *The Inverted Job Ladder in Skilled Professions* and *Collusive Capacity in Dynamic Oligopoly*.
