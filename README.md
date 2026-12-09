@@ -2,7 +2,7 @@
 
 **Researcher · Ph.D. Economist & ML Engineer · San Francisco**
 
-I love **decentralized markets and systems** because of how the information is spread out: each person sees only a minimal slice of it, and I find that genuinely beautiful. Part of me hopes Hayek’s conjecture about the limits of information aggregation is true, and that even as AI makes computation dramatically cheaper, decentralization stays valuable, because it is more beautiful and more democratic.
+Hayek wrote that the knowledge a society runs on exists only as “the dispersed bits of incomplete and frequently contradictory knowledge which all the separate individuals possess.” I don’t think that’s a flaw to engineer away. I believe in the inherent beauty of **decentralized information and power structures**, and that in this beauty *must* lie an inexorable kind of efficiency.
 
 [qrunch.app](https://qrunch.app) · [Research & CV](https://rustinpartow.github.io) · [rustin@qrunch.app](mailto:rustin@qrunch.app)
 
