@@ -2,7 +2,7 @@
 
 **Researcher · Ph.D. Economist & ML Engineer · San Francisco**
 
-I believe in the potency of **decentralized marketplaces and decentralized solutions**—exploring systems that understand user preferences to augment decentralized agentic commerce without trapping context inside centralized silos.
+I love **decentralized markets and systems** because of how the information is spread out: each person sees only a minimal slice of it, and I find that genuinely beautiful. Part of me hopes Hayek’s conjecture about the limits of information aggregation is true, and that even as AI makes computation dramatically cheaper, decentralization stays valuable, because it is more beautiful and more democratic.
 
 [qrunch.app](https://qrunch.app) · [Research & CV](https://rustinpartow.github.io) · [rustin@qrunch.app](mailto:rustin@qrunch.app)
 
